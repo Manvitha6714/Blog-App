@@ -11,7 +11,7 @@ app.use(cors())
 // Debugging: Check if DBURL is loaded correctly
 // console.log("Database URL:", process.env.DBURL);
 
-// DB connection
+
 mongoose.connect(process.env.DBURL)
     .then(() => {
         app.listen(port, () => console.log(`Server listening on port ${port}..`));
